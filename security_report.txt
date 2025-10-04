@@ -1,0 +1,11 @@
+## Security Log Analysis Report ##
+================================
+
+Total Unique IP Addresses with 404 errors: 93
+
+--- Top 5 IP Addresses Causing '404' Errors ---
+IP Address: 208.91.156.11 	 Count: 60
+IP Address: 144.76.95.39 	 Count: 14
+IP Address: 66.249.73.135 	 Count: 8
+IP Address: 91.236.75.25 	 Count: 8
+IP Address: 75.97.9.59 	 Count: 6
